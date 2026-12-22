@@ -1,0 +1,20 @@
+[project]
+name = "quote-checked-extraction"
+version = "0.1.0"
+description = "Accept values extracted by a language model only if their quote is in the source"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E741"]
