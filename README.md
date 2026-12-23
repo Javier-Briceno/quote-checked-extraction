@@ -42,7 +42,7 @@ python run.py --live example.com
 This needs the [Claude Code](https://claude.com/claude-code) command line tool, installed and signed in.
 `extract.py` calls `claude -p` once per page with the model alias `sonnet`, a JSON schema, no tools and an empty working directory.
 The page text is sent to Anthropic. Calls count against your plan or cost money.
-The live path (download and model call) is not covered by the tests and was not run for this repository.
+This version was never run with a real model or a real website. The tests cover the redirect rule, but not the download or the model call.
 
 ## What the check does not show
 
