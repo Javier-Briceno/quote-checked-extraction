@@ -31,7 +31,7 @@ flowchart LR
 
 - `pages.py` downloads the home page and pages linked as contact, about or services, and respects `robots.txt`.
 - `extract.py` and `prompt.md` hold the model call, the JSON schema and the rules.
-- `check.py` compares quote and page text, ignoring whitespace and upper/lower case.
+- `check.py` compares quote and page text, ignoring upper/lower case and treating any run of whitespace as one space.
 
 ## With a real model
 
