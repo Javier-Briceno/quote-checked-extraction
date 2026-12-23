@@ -1,10 +1,9 @@
 # quote-checked-extraction
 
-Website text goes to a language model, which returns JSON with a quote for every value.
-Code accepts a value only if its quote appears in the text of that page, ignoring upper/lower case and whitespace.
-The accepted values of all pages of one organisation are then merged.
+Reads the website of an organisation with a language model and collects facts such as its address and opening hours.
+The model has to quote the words behind every value. The program looks for that quote in the text of the page and rejects the value if it is not there.
 If two pages disagree, the field gets no value and both candidates are listed.
-Python standard library only.
+It uses only the Python standard library.
 
 ## Example
 
@@ -45,11 +44,11 @@ This needs the [Claude Code](https://claude.com/claude-code) command line tool, 
 The page text is sent to Anthropic. Calls count against your plan or cost money.
 The live path (download and model call) is not covered by the tests and was not run for this repository.
 
-## What a literal quote proves
+## What the check does not show
 
-It proves that the quoted words are in the text the program read.
+The check only shows that the quoted words are in the text the program read.
 
-It does not prove that:
+It does not show that:
 
 - the value follows from the quote (a model can quote a real sentence and draw a wrong conclusion),
 - the sentence is about this organisation, or is still true,
@@ -74,7 +73,7 @@ python -m unittest
 
 ## Use of AI
 
-I use AI coding assistants to draft and revise code. I define the requirements and limits, and check the changes with tests.
+The code was written with AI coding assistants.
 
 ## Licence
 
